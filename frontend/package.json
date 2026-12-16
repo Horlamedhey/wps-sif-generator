@@ -30,5 +30,10 @@
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "8.1.9"
+    }
   }
 }
